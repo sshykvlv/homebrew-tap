@@ -1,6 +1,6 @@
 cask "ai-status-bar" do
-  version "0.2.2"
-  sha256 "5af554db1a2f5d6e4a309ea9959290070f6d6272afcd9649dd270378ebaa5f01"
+  version "0.2.3"
+  sha256 "3f4bec2d45b01e279b42b41d600992b68dba5d5e583cd6406b70952196a89578"
 
   url "https://github.com/sshykvlv/ai-status-bar/releases/download/v#{version}/AIStatusBar.zip",
       verified: "github.com/sshykvlv/ai-status-bar/"
